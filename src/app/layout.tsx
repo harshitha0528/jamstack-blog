@@ -34,7 +34,7 @@ export default function RootLayout({
 }
 */
 
-export const metadata = { title: "My JAMstack Blog" };
+/*export const metadata = { title: "My JAMstack Blog" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -44,6 +44,32 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav>
             <a href="/" style={{ marginRight: 12 }}>Home</a>
             <a href="/blog">Blog</a>
+          </nav>
+        </header>
+
+        <main>{children}</main>
+      </body>
+    </html>
+  );
+}
+*/
+
+import Link from "next/link";
+import "./globals.css"; // optional if you have global styles
+
+export const metadata = {
+  title: "My JAMstack Blog",
+  description: "A simple JAMstack blog built with Next.js",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body style={{ fontFamily: "system-ui, sans-serif", margin: 20 }}>
+        <header style={{ marginBottom: 20 }}>
+          <nav>
+            <Link href="/" style={{ marginRight: 12 }}>Home</Link>
+            <Link href="/blog">Blog</Link>
           </nav>
         </header>
 

@@ -103,11 +103,27 @@ export default function Home() {
 }
 */
 
-export default function Home() {
+/*export default function Home() {
   return (
     <div>
       <h1>Welcome — My JAMstack Blog</h1>
       <p>Go to <a href="/blog">/blog</a> to see posts.</p>
+    </div>
+  );
+}
+*/
+import Link from "next/link";
+
+export default function Home() {
+  return (
+    <div>
+      <h1>Welcome to My JAMstack Blog</h1>
+      <p>
+        This is a simple blog built with Next.js, Markdown posts, and JAMstack principles.
+      </p>
+      <p>
+        Go to <Link href="/blog">Blog</Link> to see all posts.
+      </p>
     </div>
   );
 }
