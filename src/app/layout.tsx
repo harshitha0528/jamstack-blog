@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+/*import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -28,6 +28,26 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+      </body>
+    </html>
+  );
+}
+*/
+
+export const metadata = { title: "My JAMstack Blog" };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html>
+      <body style={{ fontFamily: "system-ui, sans-serif", margin: 20 }}>
+        <header style={{ marginBottom: 20 }}>
+          <nav>
+            <a href="/" style={{ marginRight: 12 }}>Home</a>
+            <a href="/blog">Blog</a>
+          </nav>
+        </header>
+
+        <main>{children}</main>
       </body>
     </html>
   );

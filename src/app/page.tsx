@@ -1,4 +1,4 @@
-import Image from "next/image";
+/*import Image from "next/image";
 
 export default function Home() {
   return (
@@ -98,6 +98,16 @@ export default function Home() {
           Go to nextjs.org →
         </a>
       </footer>
+    </div>
+  );
+}
+*/
+
+export default function Home() {
+  return (
+    <div>
+      <h1>Welcome — My JAMstack Blog</h1>
+      <p>Go to <a href="/blog">/blog</a> to see posts.</p>
     </div>
   );
 }
